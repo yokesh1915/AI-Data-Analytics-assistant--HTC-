@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Uploaded datasets
+backend/uploads/
+uploads/
+**/uploads/
+
+# Build files
+frontend/dist/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
