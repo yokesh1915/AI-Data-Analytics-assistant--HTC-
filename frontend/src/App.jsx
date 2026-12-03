@@ -9,7 +9,6 @@ import {
   Database,
   MessageSquare,
   FileBarChart,
-  Settings,
   Bell,
   Search,
   Upload,
@@ -132,8 +131,7 @@ function App() {
     { name: 'Dashboard', icon: LayoutDashboard },
     { name: 'My Datasets', icon: Database },
     { name: 'AI Assistant', icon: MessageSquare },
-    { name: 'Reports', icon: FileBarChart },
-    { name: 'Settings', icon: Settings }
+    { name: 'Reports', icon: FileBarChart }
   ];
 
   const formatNumber = (value) => {
@@ -3217,32 +3215,6 @@ function App() {
                 </div>
               )}
             </div>
-
-          </div>
-
-        )}
-
-        {/* =====================================
-            SETTINGS PAGE
-        ===================================== */}
-
-        {activePage === 'Settings' && (
-
-          <div className="placeholder-page">
-
-            <Settings size={42} />
-
-            <h2>Settings</h2>
-
-            <p>
-              This section will be developed in the next phase.
-            </p>
-
-            <button
-              onClick={() => setActivePage('Dashboard')}
-            >
-              Back to Dashboard
-            </button>
 
           </div>
 
