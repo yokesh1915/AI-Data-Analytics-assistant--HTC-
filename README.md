@@ -56,6 +56,19 @@ The platform is designed to make data analytics more accessible, efficient, and 
 - Generate downloadable PDF analytics reports.
 - Save generated reports.
 - View previously generated reports.
+## 📸 Application Screenshots
+
+### Dashboard
+![DataMind Dashboard](screenshots/Dashboard.png)
+
+### My Datasets
+![DataMind My Datasets](screenshots/My%20Dataset.png)
+
+### AI Assistant
+![DataMind AI Assistant](screenshots/AI%20Assistance.png)
+
+### Reports
+![DataMind Reports](screenshots/Reports.png)
 - Manage report history.
 
 ---
